@@ -2,6 +2,8 @@
 
 A macOS app to reclaim disk space by cleaning up developer tool caches and artifacts.
 
+![DevCleanup screenshot](assets/screenshot.png)
+
 ## What it cleans
 
 | Category | Items |
