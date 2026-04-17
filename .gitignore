@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# SwiftPM build artifacts
+.build/
+
+# Xcode user-specific data
+.DerivedData/
+*.xcuserstate
+xcuserdata/
+.swiftpm/xcode/xcuserdata/
+.swiftpm/xcode/package.xcworkspace/xcuserdata/
+
+# Compiled app bundles & archives
+*.app/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.zip
+
+# Local distribution builds
+dist/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+.vscode
